@@ -9,16 +9,19 @@ _Pursuing Computer Engineering with Honours in AI/ML_
 <samp>
 
 Languages:<br>
-C++ / Python / Java<br><br>
+C++ / Python / Java / SQL<br><br>
 
 Packages & Frameworks:<br>
-NumPy / Pandas / TensorFlow / PyTorch / Keras / Matplotlib / Scikit-Learn / ComfyUI<br><br>
+NumPy / Pandas / TensorFlow / PyTorch / Matplotlib / Scikit-Learn / ComfyUI<br><br>
 
-Databases:<br>
-MySQL / MongoDB / Qdrant<br><br>
+Web & Databases:<br>
+MySQL / MongoDB / HTML / CSS<br><br>
 
-Tools:<br>
-Kaggle / Anaconda Navigator / Jupyter Notebook / VSCode / Cursor<br>
+Tools & Platforms:<br>
+Kaggle / Linux / Bash / Git / GitHub / Jupyter Notebook / VSCode / Cursor<br>
+
+Core Concepts:<br>
+DSA / OOP / DBMS / Operating Systems / Computer Networks
 
 </samp>
 
